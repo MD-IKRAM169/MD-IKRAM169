@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="https://github.com/MD-IKRAM169"><img alt="English" src="https://img.shields.io/badge/Language-English-176B65?style=for-the-badge"></a>
+  <a href="https://github.com/MD-IKRAM169/MD-IKRAM169/blob/main/README_DE.md"><img alt="Deutsch" src="https://img.shields.io/badge/Sprache-Deutsch-315C81?style=for-the-badge"></a>
+</p>
+
 <h1 align="center">Hi, I'm Md Ikram Tareq 👋</h1>
 
 <p align="center"><strong>Data Analytics · Business Intelligence · Data Engineering</strong></p>
@@ -41,6 +46,9 @@ My coursework is complete, with only my master's thesis remaining. Expected grad
 ![NumPy](https://img.shields.io/badge/NumPy-386B9D?style=for-the-badge&logo=numpy&logoColor=white)
 ![DAX](https://img.shields.io/badge/DAX-8A6514?style=for-the-badge)
 ![Power Query](https://img.shields.io/badge/Power_Query-8A6514?style=for-the-badge)
+![Power Automate](https://img.shields.io/badge/Power_Automate-2866B1?style=for-the-badge)
+![SharePoint](https://img.shields.io/badge/SharePoint-176B65?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-624B92?style=for-the-badge)
 
 **Data Engineering & Data Quality**
 
@@ -59,12 +67,6 @@ My coursework is complete, with only my master's thesis remaining. Expected grad
 ![WEKA](https://img.shields.io/badge/WEKA-624B92?style=for-the-badge)
 ![R](https://img.shields.io/badge/R-3165A5?style=for-the-badge&logo=r&logoColor=white)
 ![LIWC](https://img.shields.io/badge/LIWC-624B92?style=for-the-badge)
-
-**Automation, Collaboration & AI Agents**
-
-![Power Automate](https://img.shields.io/badge/Power_Automate-2866B1?style=for-the-badge)
-![SharePoint](https://img.shields.io/badge/SharePoint-176B65?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI_Agents-624B92?style=for-the-badge)
 
 
 **Development & Reproducibility**
