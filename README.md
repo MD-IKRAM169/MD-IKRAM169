@@ -49,6 +49,7 @@ My coursework is complete, with only my master's thesis remaining. Expected grad
 ![APIs](https://img.shields.io/badge/APIs-176B65?style=for-the-badge)
 ![Data Modeling](https://img.shields.io/badge/Data_Modeling-315C81?style=for-the-badge)
 ![Data Validation](https://img.shields.io/badge/Data_Validation-315C81?style=for-the-badge)
+![Snowflake](https://img.shields.io/badge/Snowflake-176D91?style=for-the-badge&logo=snowflake&logoColor=white)
 
 **Machine Learning & Research**
 
@@ -58,6 +59,13 @@ My coursework is complete, with only my master's thesis remaining. Expected grad
 ![WEKA](https://img.shields.io/badge/WEKA-624B92?style=for-the-badge)
 ![R](https://img.shields.io/badge/R-3165A5?style=for-the-badge&logo=r&logoColor=white)
 ![LIWC](https://img.shields.io/badge/LIWC-624B92?style=for-the-badge)
+
+**Automation, Collaboration & AI Agents**
+
+![Power Automate](https://img.shields.io/badge/Power_Automate-2866B1?style=for-the-badge)
+![SharePoint](https://img.shields.io/badge/SharePoint-176B65?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-624B92?style=for-the-badge)
+
 
 **Development & Reproducibility**
 
